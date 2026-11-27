@@ -24,3 +24,5 @@ dist-ssr
 # Local env & archives
 .env
 *.zip
+
+.vercel
